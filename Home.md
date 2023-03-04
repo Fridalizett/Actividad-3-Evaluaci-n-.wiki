@@ -8,7 +8,9 @@ Obtener   el vector de velocidades lineales y el vector de velocidades angulares
 ![imagen](https://user-images.githubusercontent.com/100945720/222845340-232e8d24-e3b9-48ae-a256-a11cce99d553.png)
 
 
-Robot 1 
+Robot 1
+El primer robot es un robot de tres grados de libertad, una junta rotacional seguida de dos juntas prismáticas.
+
 
 
 

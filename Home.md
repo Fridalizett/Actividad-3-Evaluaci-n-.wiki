@@ -8,6 +8,7 @@ Obtener   el vector de velocidades lineales y el vector de velocidades angulares
 
 ![imagen](https://user-images.githubusercontent.com/100945720/222845340-232e8d24-e3b9-48ae-a256-a11cce99d553.png)
 
+
 Robot 1 
 
 

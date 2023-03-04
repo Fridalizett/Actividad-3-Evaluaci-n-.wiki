@@ -11,35 +11,35 @@ Obtener   el vector de velocidades lineales y el vector de velocidades angulares
 El primero es un robot cilindrico de tres grados de libertad, una junta rotacional seguida de dos juntas prismáticas.
 Para ello se define la configuración para cada una de estas juntas
 
-```
+```MATLAB
 
 %Configuración del robot, 0 para junta rotacional, 1 para junta prismática
 RP=[0 1 1];
 
 ```
 
-```
-```
-
-```
+```MATLAB
 ```
 
-```
-```
-
-```
+```MATLAB
 ```
 
-```
-```
-
-```
+```MATLAB
 ```
 
-```
+```MATLAB
 ```
 
+```MATLAB
 ```
+
+```MATLAB
+```
+
+```MATLAB
+```
+
+```MATLAB
 ```
 
 

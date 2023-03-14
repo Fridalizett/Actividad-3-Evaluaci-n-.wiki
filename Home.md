@@ -50,7 +50,28 @@ R(:,:,3)= [cos(th3) -sin(th3)  0;
            0         0         1];
 ```
 
+Se calculan los jaobianos para realizar las rotaciones, considerando las thetas de cada articulación
 ```MATLAB
+%Calculamos el jacobiano lineal de forma diferencial
+disp('Jacobiano lineal obtenido de forma diferencial');
+%Derivadas parciales de x respecto a th1 y th2
+Jv11= functionalDerivative(PO(1,1,GDL), th1);
+Jv12= functionalDerivative(PO(1,1,GDL), th2);
+Jv13= functionalDerivative(PO(1,1,GDL), th3);
+%Derivadas parciales de y respecto a th1 y th2
+Jv21= functionalDerivative(PO(2,1,GDL), th1);
+Jv22= functionalDerivative(PO(2,1,GDL), th2);
+Jv23= functionalDerivative(PO(2,1,GDL), th3);
+%Derivadas parciales de z respecto a th1 y th2
+Jv31= functionalDerivative(PO(3,1,GDL), th1);
+Jv32= functionalDerivative(PO(3,1,GDL), th2);
+Jv33= functionalDerivative(PO(3,1,GDL), th3);
+
+%Creamos la matríz del Jacobiano lineal
+jv_d=simplify([Jv11 Jv12 Jv13;
+               Jv21 Jv22 Jv23;
+              Jv31 Jv32 Jv33]);
+pretty(jv_d);
 
 ```
 

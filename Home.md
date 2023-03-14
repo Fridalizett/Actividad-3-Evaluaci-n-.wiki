@@ -14,14 +14,44 @@ Para ello se define la configuración para cada una de estas juntas
 ```MATLAB
 
 %Configuración del robot, 0 para junta rotacional, 1 para junta prismática
-RP=[0 1 1];
+RP=[0 0 0];
 
+```
+La primera articulación se encuentra elevada en una altura que se está representando como l1 en la matriz de posición, mientras que en la articulación 1 y 2, las longitudes de cada una están mostradas por a1 y a2. siendo así que en la tercera articulación al girar sobre su mismo eje no cuenta con dicha longitud.
+
+```MATLAB
+%Articulación 1 
+%Posición de la articulación 1 respecto a 0
+P(:,:,1)= [a1*cos(th1); 
+           a1*sin(th1);
+                    l1];
+%Matriz de rotación de la junta 1 respecto a 0
+R(:,:,1)= [cos(th1) -sin(th1)  0;
+           sin(th1)  cos(th1)  0;
+           0         0         1];
+%Articulación 2
+%Posición de la articulación 2 respecto a 1
+P(:,:,2)= [a2*cos(th2); 
+           a2*sin(th2);
+                    0];
+%Matriz de rotación de la junta 1 respecto a 0
+R(:,:,2)= [cos(th2) -sin(th2)  0;
+           sin(th2)  cos(th2)  0;
+           0         0         1];
+
+%Articulación 3
+%Posición de la articulación 3 respecto a 2
+P(:,:,3)= [cos(th3); 
+           sin(th3);
+                    0];
+%Matriz de rotación de la junta 1 respecto a 0
+R(:,:,3)= [cos(th3) -sin(th3)  0;
+           sin(th3)  cos(th3)  0;
+           0         0         1];
 ```
 
 ```MATLAB
-```
 
-```MATLAB
 ```
 
 ```MATLAB

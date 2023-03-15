@@ -94,10 +94,11 @@ Se comprueba que el movimineto se refleja unicamente en el eje z debido al tipo 
 
 Resultado de la velocidad lineal
 
-
+En X y Y afecta la theta de la articulación 1, así como la longitud del mismo efector final debido al movimiento lineal que efectua, mientras que en Z, se considera solamente el valor de l2 por donde se desliza la pieza.
 ![Captura de pantalla de 2023-03-03 18-45-56](https://user-images.githubusercontent.com/100945720/222862524-823cf884-ae3c-4fa7-9641-29a92567ee77.png)
 
 Resultado de la velocidad angular
+Se involucra solamente el ángulo de movimiento de la primera articulación, ya que es la única que es rotacional.
 
 ![Captura de pantalla de 2023-03-03 18-46-20](https://user-images.githubusercontent.com/100945720/222862612-c8fe84a0-e2bf-4aa1-85e1-46b5966ca085.png)
 

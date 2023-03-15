@@ -82,7 +82,7 @@ Se involucra el movimiento de cada unas de las juntas, ya que el movimiento simu
 ![Captura de pantalla de 2023-03-03 18-43-47](https://user-images.githubusercontent.com/100945720/222862277-ada4b9d0-54d6-46ed-ac27-80871f8326cb.png)
 
 Resultado de la velocidad angular
-Se comprueba que el movimineto se refleja unicamente en el eje z debido al tipo de movimiento que se efectua 
+Se comprueba que el movimineto se refleja unicamente en el eje z debido al tipo de movimiento que se efectua y depende del movimiento de las tres juntas
 
 ![Captura de pantalla de 2023-03-03 18-41-46](https://user-images.githubusercontent.com/100945720/222862164-bd6e9ed3-73f0-4961-a7eb-840fa4c3af55.png)
 

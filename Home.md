@@ -79,12 +79,12 @@ Resultado de la velocidad lineal
 
 Se involucra el movimiento de cada unas de las juntas, ya que el movimiento simultaneo afecta el movimiento y posición del efector final
 
-![Captura de pantalla de 2023-03-03 18-45-56](https://user-images.githubusercontent.com/100945720/222862524-823cf884-ae3c-4fa7-9641-29a92567ee77.png)
+![Captura de pantalla de 2023-03-03 18-43-47](https://user-images.githubusercontent.com/100945720/222862277-ada4b9d0-54d6-46ed-ac27-80871f8326cb.png)
 
 Resultado de la velocidad angular
 Se comprueba que el movimineto se refleja unicamente en el eje z debido al tipo de movimiento que se efectua 
 
-![Captura de pantalla de 2023-03-03 18-46-20](https://user-images.githubusercontent.com/100945720/222862612-c8fe84a0-e2bf-4aa1-85e1-46b5966ca085.png)
+![Captura de pantalla de 2023-03-03 18-41-46](https://user-images.githubusercontent.com/100945720/222862164-bd6e9ed3-73f0-4961-a7eb-840fa4c3af55.png)
 
 
 
@@ -94,9 +94,11 @@ Se comprueba que el movimineto se refleja unicamente en el eje z debido al tipo 
 
 Resultado de la velocidad lineal
 
-![Captura de pantalla de 2023-03-03 18-43-47](https://user-images.githubusercontent.com/100945720/222862277-ada4b9d0-54d6-46ed-ac27-80871f8326cb.png)
+
+![Captura de pantalla de 2023-03-03 18-45-56](https://user-images.githubusercontent.com/100945720/222862524-823cf884-ae3c-4fa7-9641-29a92567ee77.png)
 
 Resultado de la velocidad angular
 
-![Captura de pantalla de 2023-03-03 18-41-46](https://user-images.githubusercontent.com/100945720/222862164-bd6e9ed3-73f0-4961-a7eb-840fa4c3af55.png)
+![Captura de pantalla de 2023-03-03 18-46-20](https://user-images.githubusercontent.com/100945720/222862612-c8fe84a0-e2bf-4aa1-85e1-46b5966ca085.png)
+
 
